@@ -14,7 +14,7 @@
 		</data>
 		<key>Headers/OrendaFormulaiOS-Swift.h</key>
 		<data>
-		8lwcnOdJU97NOAsSj2g5lt77YwU=
+		kdH8qjQkaYV/fTOzAw67RHwbMbA=
 		</data>
 		<key>Headers/OrendaFormulaiOS.h</key>
 		<data>
@@ -26,15 +26,15 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		fdifhZi/vfUJDK5C+CfyxLgmd78=
+		OhV0XCAXMlrlRuINKNCV8x4Hhkw=
 		</data>
 		<key>Modules/OrendaFormulaiOS.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo</key>
 		<data>
-		a0eT/4n35WOFBRdtWr0+dz5QMTI=
+		nJxoWERkdWGwVM2+jzdgVrxMre8=
 		</data>
 		<key>Modules/OrendaFormulaiOS.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo</key>
 		<data>
-		Lu0JugDN6FBeJCZOYTvGiQwMiH0=
+		hwSwOz0zOKS4WuJVOPSOWDV4v3M=
 		</data>
 		<key>Modules/OrendaFormulaiOS.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
@@ -42,19 +42,19 @@
 		</data>
 		<key>Modules/OrendaFormulaiOS.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		61K5Rvv8YqU6EOJQIh/xFQpyuXA=
+		ym1zS74DnEdQqBv4yORWMM5upJY=
 		</data>
 		<key>Modules/OrendaFormulaiOS.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		K7DzPQ4N1lpy6CZ54iiuVyKBofs=
+		3CpcVIaV5++iUY2g3NlTHSTrKlI=
 		</data>
 		<key>Modules/OrendaFormulaiOS.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		61K5Rvv8YqU6EOJQIh/xFQpyuXA=
+		ym1zS74DnEdQqBv4yORWMM5upJY=
 		</data>
 		<key>Modules/OrendaFormulaiOS.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		8Z8MjItY59kTimpDDECCTdQKzcs=
+		WOn95d3aaWBoaMX/JFDq3CaIt14=
 		</data>
 		<key>Modules/OrendaFormulaiOS.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
@@ -62,19 +62,19 @@
 		</data>
 		<key>Modules/OrendaFormulaiOS.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		zqcfobtnBpqUnvEDGT1F3X8ElNE=
+		g9gXeQfASrYwk39VX2fl8o7/GbY=
 		</data>
 		<key>Modules/OrendaFormulaiOS.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		mrQxqm36dpS/RcxCVIH01pcgtag=
+		ZjIL/oqZ+kQsVCaFI2DEch5VJI4=
 		</data>
 		<key>Modules/OrendaFormulaiOS.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		zqcfobtnBpqUnvEDGT1F3X8ElNE=
+		g9gXeQfASrYwk39VX2fl8o7/GbY=
 		</data>
 		<key>Modules/OrendaFormulaiOS.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		F9a8A6H5+dm1MxHmiNpVf+tOz3s=
+		hCcMY5RGcUYqBaBKEw6NHGW/KfE=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -101,7 +101,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			FSZDcm1KamlN9JjiOx/KQA/Fg26gISwUC9/iTb1xOHA=
+			j8xAUjO7iDbvuFMysFYMSQziB+u+x+DfBiTnBjekh2k=
 			</data>
 		</dict>
 		<key>Headers/OrendaFormulaiOS.h</key>
@@ -122,14 +122,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			l4iU63Tgkz/CD2hhrlr5fD09fr0gfa6N3mRkDNkWBTI=
+			PL2geKrYzMLYR1wtiTo1UIFLbmRtVXQ5vLLwBnWhnWI=
 			</data>
 		</dict>
 		<key>Modules/OrendaFormulaiOS.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			oPOTk06hCOgKskLws0nbKdVTAh0mecfx13lSAB/SWrM=
+			0tgJHJsm5Kw4+li3/AxmbfX1yKPDOXbbs7f0/TLvSgo=
 			</data>
 		</dict>
 		<key>Modules/OrendaFormulaiOS.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
@@ -143,28 +143,28 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Wg7Nedx5x4mryXWvQ0O9MPKQdYdI7iHFquHMVD/0m04=
+			2NLude8W0udNrqc4+NjzWYFJiQemPU7fMFxYtYNkw5Y=
 			</data>
 		</dict>
 		<key>Modules/OrendaFormulaiOS.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			aXbZc/96JnbLHDrnzjGwsSqql5uB8MuZzj/tBBg0KkI=
+			mxaVWbfuF/oJKbUcWBzMZ7VCWHXiwpF+IfB8qGyEALg=
 			</data>
 		</dict>
 		<key>Modules/OrendaFormulaiOS.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Wg7Nedx5x4mryXWvQ0O9MPKQdYdI7iHFquHMVD/0m04=
+			2NLude8W0udNrqc4+NjzWYFJiQemPU7fMFxYtYNkw5Y=
 			</data>
 		</dict>
 		<key>Modules/OrendaFormulaiOS.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			g4Pl60gGTNrr7pMPcsI6RPQMqdNZwkjxE6K53/LFv4Y=
+			oj4f/656UUzIcHYbocksVugagNpcjc/5CRNkQ12O1Xk=
 			</data>
 		</dict>
 		<key>Modules/OrendaFormulaiOS.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
@@ -178,28 +178,28 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			cUXvmTeJ1dO0CGJAcwM5/a7x0Hi5swxFkXnia8sQ6t8=
+			aRFcnF2wyyZuqHdq3/jJcM+9cYNrf+UINUrc02KR+vQ=
 			</data>
 		</dict>
 		<key>Modules/OrendaFormulaiOS.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			IPl6m5NoORYNealDFl8i7Hks16ML/Rc6ce9ql5ehCSg=
+			3qH8Hmusgc/uLMZR9N/6vdqBuH7uI66+G+2a2Gnx0Oo=
 			</data>
 		</dict>
 		<key>Modules/OrendaFormulaiOS.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			cUXvmTeJ1dO0CGJAcwM5/a7x0Hi5swxFkXnia8sQ6t8=
+			aRFcnF2wyyZuqHdq3/jJcM+9cYNrf+UINUrc02KR+vQ=
 			</data>
 		</dict>
 		<key>Modules/OrendaFormulaiOS.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			HQWBDz/GnbsTJru7EqaOAqHN6RoNEOxojonAARN1TgM=
+			79/+U4YdvLv69GBOnkZF+cC8o5xZiKX5NW3dr9pwLEY=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
