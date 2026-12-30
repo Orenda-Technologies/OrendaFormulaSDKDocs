@@ -7,5 +7,4 @@ framework module OrendaFormulaiOS {
 
 module OrendaFormulaiOS.Swift {
   header "OrendaFormulaiOS-Swift.h"
-  requires objc
 }
